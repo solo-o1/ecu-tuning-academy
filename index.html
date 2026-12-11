@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b1220">
+<meta name="description" content="أكاديمية عربية مجانية لتعلّم ECU Tuning وEngine Management من الصفر، مع خطة، دروس، محاكيات، اختبارات ومصادر رسمية.">
+<title>أكاديمية ECU Tuning | تعلّم من الصفر</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#home"><span class="brand-mark">ECU</span><span><b>أكاديمية ECU</b><small>ENGINE MANAGEMENT LAB</small></span></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة">☰</button>
+  <nav id="mainNav">
+    <a href="#roadmap">الخطة</a><a href="#lessons">الدروس</a><a href="#simulators">المحاكيات</a><a href="#software">البرامج</a><a href="#library">المكتبة</a><a href="#glossary">القاموس</a><a href="#quiz">اختبر نفسك</a>
+  </nav>
+</header>
+<main id="home">
+<section class="hero container">
+  <div class="hero-copy">
+    <p class="eyebrow">مسار تعليمي عملي • مستوى مبتدئ</p>
+    <h1>تعلّم برمجة كمبيوترات السيارات<br><em>خطوة بخطوة.</em></h1>
+    <p class="lead">من أساسيات المحرك والحساسات إلى Standalone ECU وFactory ECU Remapping. ادرس على اللابتوب، جرّب على محاكيات افتراضية، وتقدّم وفق خطة واضحة.</p>
+    <div class="hero-actions"><a class="btn primary" href="#roadmap">ابدأ خطتك <span>←</span></a><a class="btn ghost" href="#simulators">افتح المحاكيات</a></div>
+    <div class="hero-stats"><div><b>12 أسبوع</b><span>خطة منظمة</span></div><div><b>مسارين</b><span>Standalone + Remapping</span></div><div><b>0 أجهزة</b><span>للبداية</span></div></div>
+  </div>
+  <div class="hero-visual" aria-label="رسم توضيحي لخريطة محرك"><div class="orb"></div><div class="ecu-panel"><div class="panel-head"><span>ENGINE CONTROL</span><i></i><i></i><i></i></div><div class="panel-grid"><div class="gauge"><span>RPM</span><b>2,450</b><small>rev/min</small></div><div class="gauge"><span>LAMBDA</span><b>1.00</b><small>ratio</small></div><div class="gauge"><span>MAP</span><b>42</b><small>kPa</small></div><div class="map-mini"><span>VE TABLE</span><div class="heat"></div></div></div><div class="signal"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div></div><div class="float-label label-a">FUEL MAP</div><div class="float-label label-b">IGNITION</div></div>
+</section>
+<section class="container notice-grid">
+  <div class="notice safe"><b>ابدأ بدون شراء معدات</b><p>كل ما تحتاجه الآن لابتوب وإنترنت. استكشف البرامج واقرأ الأدلة وتدرّب على محاكيات تعليمية.</p></div>
+  <div class="notice caution"><b>التعلم الافتراضي ليس اعتماداً للخرائط</b><p>لا تستخدم أرقام المحاكيات أو ملفات مجهولة على محرك حقيقي. الضبط الفعلي يتطلب معدات وقياسات وخبرة وإشرافاً مؤهلاً.</p></div>
+</section>
+<section id="dashboard" class="container section">
+  <div class="section-head"><div><p class="eyebrow">لوحة تقدمك</p><h2>تابع رحلتك التعليمية</h2><p>يُحفظ التقدم محلياً على نفس المتصفح والجهاز.</p></div><button id="resetProgress" class="text-btn">إعادة ضبط التقدم</button></div>
+  <div class="progress-card"><div class="progress-top"><div><strong id="progressPercent">0%</strong><span>إنجاز الخطة</span></div><div class="progress-count" id="progressCount">0 / 36 مهمة</div></div><div class="progress-track"><div id="progressBar"></div></div><div class="progress-foot"><span>استمر بخطوات صغيرة وثابتة.</span><span id="nextTask">المهمة التالية: ابدأ بالأسبوع الأول</span></div></div>
+</section>
+<section id="roadmap" class="container section">
+  <div class="section-head"><div><p class="eyebrow">من الصفر إلى مستوى تأسيسي قوي</p><h2>الخطة التعليمية — 12 أسبوعاً</h2><p>اقترحنا 5 أيام أسبوعياً، 60–90 دقيقة يومياً. لا تستعجل الانتقال قبل فهم الأساسيات.</p></div><span class="chip">36 مهمة عملية</span></div>
+  <div id="roadmapList" class="roadmap-list"></div>
+</section>
+<section id="lessons" class="container section">
+ <div class="section-head"><div><p class="eyebrow">محتوى تتعلمه هنا</p><h2>الدروس الأساسية</h2><p>افتح كل درس واقرأ الشرح المختصر، ثم نفّذ المهمة الموجودة فيه.</p></div></div>
+ <div id="lessonGrid" class="lesson-grid"></div>
+</section>
+<section id="simulators" class="container section">
+ <div class="section-head"><div><p class="eyebrow">مختبر افتراضي</p><h2>محاكيات وتجارب على المتصفح</h2><p>هذه أفضل نقطة تبدأ منها بما أنك لا تملك سيارة أو ECU. بعضها يعلّم التونينغ فعلياً داخل نموذج مبسّط.</p></div></div>
+ <div class="resource-grid" id="simulatorGrid"></div>
+</section>
+<section id="software" class="container section">
+ <div class="section-head"><div><p class="eyebrow">بيئة العمل</p><h2>برامج التونينغ التي ستتعرف عليها</h2><p>قسّم تعلمك إلى أنظمة Standalone وبرامج قراءة ومعايرة ملفات كمبيوتر الوكالة.</p></div></div>
+ <div class="tabs" role="tablist"><button class="tab active" data-tab="standalone">Standalone ECU</button><button class="tab" data-tab="remap">Factory ECU / Remapping</button><button class="tab" data-tab="support">أدوات مساعدة</button></div>
+ <div id="softwareGrid" class="resource-grid"></div>
+</section>
+<section id="practice" class="container section">
+ <div class="section-head"><div><p class="eyebrow">تطبيق بدون مخاطرة</p><h2>تمارين عملية على اللابتوب</h2></div></div>
+ <div class="practice-grid">
+  <article class="practice-card"><span class="practice-number">01</span><h3>ارسم خريطة افتراضية</h3><p>افتح جدولاً في Excel أو Google Sheets. ضع RPM على محور وLoad على المحور الآخر. اكتب قيماً تعليمية عشوائية بهدف فهم شكل الجدول فقط، ولا تستخدمها كمعايرة.</p><a href="https://sheets.google.com" target="_blank" rel="noopener">افتح Google Sheets ↗</a></article>
+  <article class="practice-card"><span class="practice-number">02</span><h3>حلّل تسجيل بيانات</h3><p>أنشئ أعمدة Time وRPM وThrottle وMAP وLambda في CSV. جرّب رسمها مع الزمن وتعلّم قراءة العلاقة بينها.</p><a href="https://www.libreoffice.org/discover/calc/" target="_blank" rel="noopener">LibreOffice Calc ↗</a></article>
+  <article class="practice-card"><span class="practice-number">03</span><h3>اقرأ ملف BIN بأمان</h3><p>تعرّف على Hex وBinary وMap وAxis داخل ملف تدريب عام. لا تكتب ملفاً على ECU ولا تستخدم تعريفاً غير مطابق.</p><a href="https://www.tunerpro.net/" target="_blank" rel="noopener">موقع TunerPro ↗</a></article>
+  <article class="practice-card"><span class="practice-number">04</span><h3>وثّق نتائج المحاكاة</h3><p>سجّل فرضيتك، التغيير الافتراضي، ما لاحظته، وما الذي تعلمته. ميّز دائماً بين نتيجة المحاكي وبيانات محرك حقيقي.</p><a href="#journal">افتح دفتر التعلم ↓</a></article>
+ </div>
+</section>
+<section id="journal" class="container section">
+ <div class="section-head"><div><p class="eyebrow">دفتر ملاحظاتك</p><h2>سجّل ما تعلمته</h2><p>الملاحظات تحفظ على جهازك ولا تُرسل إلى أي خادم.</p></div></div>
+ <div class="journal-card"><label for="journalText">ملاحظات اليوم</label><textarea id="journalText" rows="6" placeholder="مثلاً: اليوم فهمت الفرق بين MAP وMAF..."></textarea><div class="journal-bottom"><span id="savedNotice">الحفظ تلقائي على هذا المتصفح.</span><button class="btn small-btn" id="downloadNotes">نزّل ملاحظاتي TXT</button></div></div>
+</section>
+<section id="library" class="container section">
+ <div class="section-head"><div><p class="eyebrow">مصادر موثوقة</p><h2>مكتبة الفيديوهات والأدلة</h2><p>روابط منتقاة أو عمليات بحث محددة. فضّل أدلة المصنع على الفيديوهات العشوائية، وتأكد من مطابقة إصدار البرنامج.</p></div></div>
+ <div class="library-grid" id="libraryGrid"></div>
+</section>
+<section id="glossary" class="container section">
+ <div class="section-head"><div><p class="eyebrow">مرجع سريع</p><h2>قاموس المصطلحات</h2><p>ابحث عن المصطلح بالإنجليزي أو العربي.</p></div></div>
+ <input id="glossarySearch" class="search" type="search" placeholder="ابحث: AFR, MAP, Knock...">
+ <div id="glossaryGrid" class="glossary-grid"></div>
+</section>
+<section id="quiz" class="container section">
+ <div class="section-head"><div><p class="eyebrow">راجع فهمك</p><h2>اختبار قصير للمبتدئين</h2><p>اختَر إجابة ثم اعرض النتيجة والتفسير.</p></div></div>
+ <div id="quizBox" class="quiz-box"></div>
+</section>
+<section id="next-steps" class="container section">
+ <div class="section-head"><div><p class="eyebrow">بعد إكمال الخطة</p><h2>متى تشتري معدات؟</h2></div></div>
+ <div class="next-grid"><div class="next-step"><b>أولاً: خبرة نظرية ومحاكاة</b><p>أكمل المفاهيم واقرأ دليل جهاز واحد بالكامل قبل شراء أي Hardware.</p></div><div class="next-step"><b>ثانياً: تدريب مراقَب</b><p>ابحث عن ورشة أو مدرب معتمد لتتعلم التوصيل، المعايرة، القياس، والاسترجاع الآمن.</p></div><div class="next-step"><b>ثالثاً: معدات مناسبة</b><p>اختيار ECU وكابلات وحساس Wideband وعتاد قياس يعتمد على نوع السيارة والمشروع، وليس قائمة واحدة للجميع.</p></div></div>
+</section>
+</main>
+<footer><div class="container footer-inner"><div><b>أكاديمية ECU</b><p>مورد تعليمي مستقل، وليس تابعاً لشركات Link أو Haltech أو ECUMaster أو EVC.</p></div><a href="#home">العودة للأعلى ↑</a></div><div class="container copyright">© <span id="year"></span> ECU Tuning Academy • تعليم مسؤول وآمن</div></footer>
+<script src="app.js"></script>
+</body></html>
